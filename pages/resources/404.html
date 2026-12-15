@@ -1,64 +1,52 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <title>shadow-claw-template - redirect service</title>
+    <title>Scribus - page not found</title>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="shadow-claw-template - redirect service"
+      content="The requested Scribus page was not found."
     />
     <meta name="robots" content="noindex" />
     <script>
       (function () {
-        const l = window.location;
+        const location = window.location;
         const isLocalhost =
-          l.hostname === "localhost" ||
-          l.hostname === "127.0.0.1" ||
-          l.hostname === "0.0.0.0";
-
+          location.hostname === "localhost" ||
+          location.hostname === "127.0.0.1" ||
+          location.hostname === "0.0.0.0";
         if (isLocalhost) return;
 
-        // store the full path + query + hash
         sessionStorage.setItem(
           "shadow-claw-github-pages-404-redirect",
-          l.pathname + l.search + l.hash,
+          location.pathname + location.search + location.hash,
         );
-
-        // redirect to entry point
-        l.replace("/shadow-claw-template/");
+        location.replace("/scribus/");
       })();
     </script>
   </head>
-  <body>
-    <main
-      style="
-        font-family: system-ui, sans-serif;
-        padding: 2rem;
-        max-width: 40rem;
-        margin: auto;
-        line-height: 1.6;
-      "
-    >
-      <h1>404 Not Found</h1>
-      <p>
-        The requested path does not exist on
-        <strong>ShadowClaw Template</strong>.
-      </p>
-      <h2>Where to look next</h2>
+  <body
+    style="
+      background: #0f1722;
+      color: #f1f6fb;
+      font-family: system-ui, sans-serif;
+      line-height: 1.6;
+    "
+  >
+    <main style="max-width: 40rem; margin: auto; padding: 2rem">
+      <h1>Page not found</h1>
+      <p>The requested Scribus page could not be found.</p>
       <ul>
-        <li><a href="/shadow-claw-template/">ShadowClaw Application</a></li>
         <li>
-          <a href="/shadow-claw-template/sitemap.xml">Site Map (sitemap.xml)</a>
+          <a style="color: #9cd2fa" href="/scribus/">Open Scribus</a>
         </li>
         <li>
-          <a href="/shadow-claw-template/llms.txt"
-            >Agent Instructions (llms.txt)</a
-          >
+          <a style="color: #9cd2fa" href="/scribus/sitemap.xml">Site map</a>
         </li>
         <li>
-          <a href="https://github.com/xt-ml/shadow-claw-template"
-            >GitHub Repository &amp; Docs</a
+          <a style="color: #9cd2fa" href="/scribus/llms.txt"
+            >Agent information</a
           >
         </li>
       </ul>

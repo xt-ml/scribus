@@ -1,15 +1,15 @@
 {
-  "background_color": "#121212",
-  "description": "ShadowClaw Template",
+  "id": "/scribus/",
+  "name": "Scribus",
+  "short_name": "Scribus",
+  "description": "Scribus running in a browser-based ShadowClaw WebVM kiosk.",
+  "start_url": "/scribus/",
+  "scope": "/scribus/",
   "display": "standalone",
-  "id": "shadow-claw-template",
-  "name": "ShadowClaw Template",
-  "short_name": "Template",
-  "scope": ".",
-  "start_url": ".",
-  "theme_color": "#121212",
+  "background_color": "#0f1722",
+  "theme_color": "#0f1722",
   "share_target": {
-    "action": "share/share-target.html",
+    "action": "/scribus/?share_target=1",
     "method": "POST",
     "enctype": "multipart/form-data",
     "params": {
@@ -18,114 +18,72 @@
       "url": "url",
       "files": [
         {
-          "name": "file",
-          "accept": [
-            "*/*",
-            "application/*",
-            "text/*",
-            "image/*",
-            "audio/*",
-            "video/*",
-            "application/octet-stream"
-          ]
+          "name": "files",
+          "accept": ["*/*"]
         }
       ]
     }
   },
   "icons": [
     {
-      "purpose": "any",
-      "sizes": "48x48",
       "src": "assets/icons/48.png",
-      "type": "image/png"
+      "sizes": "48x48",
+      "type": "image/png",
+      "purpose": "any"
     },
     {
-      "purpose": "any",
-      "sizes": "72x72",
       "src": "assets/icons/72.png",
-      "type": "image/png"
+      "sizes": "72x72",
+      "type": "image/png",
+      "purpose": "any"
     },
     {
-      "purpose": "any",
-      "sizes": "96x96",
       "src": "assets/icons/96.png",
-      "type": "image/png"
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "any"
     },
     {
-      "purpose": "any",
-      "sizes": "128x128",
       "src": "assets/icons/128.png",
-      "type": "image/png"
+      "sizes": "128x128",
+      "type": "image/png",
+      "purpose": "any"
     },
     {
-      "purpose": "any",
-      "sizes": "152x152",
       "src": "assets/icons/152.png",
-      "type": "image/png"
+      "sizes": "152x152",
+      "type": "image/png",
+      "purpose": "any"
     },
     {
-      "purpose": "any",
-      "sizes": "167x167",
       "src": "assets/icons/167.png",
-      "type": "image/png"
+      "sizes": "167x167",
+      "type": "image/png",
+      "purpose": "any"
     },
     {
-      "purpose": "any",
-      "sizes": "180x180",
       "src": "assets/icons/180.png",
-      "type": "image/png"
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
     },
     {
-      "purpose": "any",
-      "sizes": "192x192",
       "src": "assets/icons/192.png",
-      "type": "image/png"
-    },
-    {
-      "purpose": "maskable",
       "sizes": "192x192",
-      "src": "assets/icons/192.png",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any maskable"
     },
     {
-      "purpose": "any",
-      "sizes": "512x512",
       "src": "assets/icons/512.png",
-      "type": "image/png"
-    },
-    {
-      "purpose": "maskable",
       "sizes": "512x512",
-      "src": "assets/icons/512.png",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any maskable"
     },
     {
-      "purpose": "any",
-      "sizes": "1024x1024",
       "src": "assets/icons/1024.png",
-      "type": "image/png"
-    },
-    {
-      "purpose": "maskable",
       "sizes": "1024x1024",
-      "src": "assets/icons/1024.png",
-      "type": "image/png"
-    }
-  ],
-  "screenshots": [
-    {
-      "form_factor": "wide",
-      "label": "ShadowClaw Template Workbench",
-      "sizes": "1024x768",
-      "src": "assets/screenshots/shadow-claw-template-1024x768.png",
-      "type": "image/png"
-    },
-    {
-      "form_factor": "narrow",
-      "label": "ShadowClaw Template Workbench",
-      "sizes": "731x1045",
-      "src": "assets/screenshots/shadow-claw-template-731x1045.png",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any maskable"
     }
   ]
 }

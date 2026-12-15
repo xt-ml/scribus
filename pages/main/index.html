@@ -1,46 +1,32 @@
 ---
-title: "ShadowClaw Template"
+title: "Scribus"
 created: "1970-01-01T00:00:00Z"
 updated: "1970-01-01T00:00:00Z"
-slug: "shadow-claw-template"
+slug: "home"
 ---
 
-<article>
-  <h2>Welcome to ShadowClaw Template</h2>
+<article style="max-width: 42rem; margin: 0 auto; padding: 2rem">
+  <h1>Scribus</h1>
   <p>
-    This site is built with
-    <a href="https://github.com/xt-ml/shadow-claw">ShadowClaw</a> and published
-    automatically via Github Actions
+    Scribus runs inside an Alpine Linux virtual machine in your browser. The
+    first start downloads and installs its packages and can take several
+    minutes. Returning here does not stop that work.
   </p>
   <p>
-    Content lives in pages/main/ as plain markdown files. Pushing to main
-    triggers a build that pre-renders each page into a fast, static site.
+    <a
+      href="?kiosk=1"
+      target="_top"
+      style="display: inline-flex; align-items: center; min-height: 45px"
+      >Launch Scribus</a
+    >
   </p>
-
-  <h2>Pages</h2>
-  <ul>
-    <li><a href="/main/about/">About</a></li>
-  </ul>
-  <h2>How it works</h2>
-  <ol>
-    <li>Write markdown in pages/main/.</li>
-    <li>Optionally configure pretty-path URLs in pages/routes.json.</li>
-    <li>
-      Optionally configure branding, tools, or WebVM Kiosk mode in
-      shadow-claw.config.json and portable recipes in .well-known/recipes/.
-    </li>
-    <li>Push to main — Github Actions builds and deploys automatically.</li>
-  </ol>
-
-  <hr
-    style="
-      margin: 2rem 0;
-      border: 0;
-      border-top: 1px solid var(--shadow-claw-border-color, #2a402e);
-    "
-  />
-
-  <p style="text-align: center; margin-top: 1rem">
-    ➡️ <a href="/main/about/">Next Page</a>
+  <p>
+    If Scribus is still starting, Launch returns to the starting screen and its
+    boot logs. If it is already open, Launch returns to its window.
+  </p>
+  <p>
+    Scribus is stored on a persistent browser-side disk, so later starts
+    normally do not need to download the packages again. The virtual machine
+    uses network access for provisioning and runs offline afterward.
   </p>
 </article>

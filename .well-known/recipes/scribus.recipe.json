@@ -1,0 +1,37 @@
+{
+  "$schema": "https://xt-ml.github.io/shadow-claw/.well-known/schemas/webvm-recipe.v1.schema.json",
+  "schemaVersion": "1.0",
+  "id": "shadow-claw-scribus",
+  "version": "1.0.0",
+  "name": "scribus",
+  "description": "Minimal X11 Scribus desktop publishing appliance on Alpine Linux",
+  "target": {
+    "os": "linux",
+    "distro": "alpine",
+    "arch": ["aarch64", "x86_64"]
+  },
+  "requires": {
+    "display": "x11",
+    "audio": false,
+    "network": {
+      "provision": "packages",
+      "runtime": "none"
+    },
+    "minMemoryMiB": 2048
+  },
+  "repositories": [
+    "https://dl-cdn.alpinelinux.org/alpine/v3.25/main",
+    "https://dl-cdn.alpinelinux.org/alpine/v3.25/community",
+    "@testing https://dl-cdn.alpinelinux.org/alpine/edge/testing"
+  ],
+  "packages": {
+    "apk": ["adwaita-icon-theme", "font-noto", "ghostscript", "scribus"]
+  },
+  "workdir": "/home/user",
+  "check": "command -v scribus >/dev/null 2>&1",
+  "entrypoint": ["scribus", "--no-splash"],
+  "healthcheck": {
+    "type": "x11-window",
+    "timeoutMs": 120000
+  }
+}

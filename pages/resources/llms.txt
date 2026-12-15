@@ -1,18 +1,24 @@
-# [ShadowClaw Template](https://xt-ml.github.io/shadow-claw-template/)
+# Scribus
 
-> Starter template for publishing a static site with ShadowClaw as the build engine. Content lives in `pages/main/`; the included GitHub Actions workflow builds and deploys to GitHub Pages.
+> Scribus running in an Alpine Linux WebVM as a browser-based ShadowClaw kiosk.
 
-## Docs
+## Kiosk
 
-- [README](https://xt-ml.github.io/shadow-claw-template/README.md): How the template works and local development
-- [AGENTS.md](https://xt-ml.github.io/shadow-claw-template/AGENTS.md): Conventions for AI agents working on a template site
+- Planned app URL: https://xt-ml.github.io/scribus/
+- The first start downloads and installs Alpine packages and can take several minutes.
+- The guest has package network access during provisioning and no runtime network access.
+- The persistent browser-side VM disk retains the installed packages between visits.
+- Open ShadowClaw using the revealed kiosk control or `?kiosk=0`; use Launch on the fallback page to return to the kiosk.
 
-## Pages
+## Capabilities
 
-- [Home](https://xt-ml.github.io/shadow-claw-template/main)
-- [About](https://xt-ml.github.io/shadow-claw-template/main/about)
-- [Memory](https://xt-ml.github.io/shadow-claw-template/main/memory)
+- Runs the native Scribus X11 application in a frameless canvas.
+- Exposes `vm_status`, `x11_list_windows`, `x11_wait_for_window`, `x11_screenshot`, `x11_interact`, `terminal_read`, and `terminal_send` through WebMCP when enabled.
+- Supports Python-scripted CLI automation via `scribus -g -py script.py` (with the active kiosk X11 `DISPLAY`) in the WebVM terminal.
+- Registers a PWA share target for text, URLs, and files. Shared content is handled by ShadowClaw; it is not automatically opened in Scribus.
 
-## Related
+## Documentation
 
-- [ShadowClaw](https://xt-ml.github.io/shadow-claw/llms.txt)
+- [README](https://xt-ml.github.io/scribus/README.md)
+- [AGENTS.md](https://xt-ml.github.io/scribus/AGENTS.md)
+- [ShadowClaw](https://xt-ml.github.io/shadow-claw/)

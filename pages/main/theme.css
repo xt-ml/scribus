@@ -1,0 +1,55 @@
+:root,
+:root.light-mode,
+:root.dark-mode,
+html.light-mode,
+html.dark-mode,
+body.light-mode,
+body.dark-mode,
+shadow-claw,
+shadow-claw.light-mode,
+shadow-claw.dark-mode {
+  color-scheme: dark;
+  --shadow-claw-x11-background: #0f1722;
+  --shadow-claw-bg-primary: #0f1722;
+  --shadow-claw-bg-primary-reverse: #f1f6fb;
+  --shadow-claw-bg-secondary: #162334;
+  --shadow-claw-bg-tertiary: #21334a;
+  --shadow-claw-border-color: #354e6d;
+  --shadow-claw-accent-color: #6bb8f0;
+  --shadow-claw-accent-primary: #6bb8f0;
+  --shadow-claw-accent-hover: #9cd2fa;
+  --shadow-claw-accent-secondary: #3d84bf;
+  --shadow-claw-surface-tint: #3d84bf;
+  --shadow-claw-on-primary: #0f1722;
+  --shadow-claw-text-primary: #f1f6fb;
+  --shadow-claw-text-secondary: #bfd0e2;
+  --shadow-claw-text-tertiary: #8ea6bf;
+  --shadow-claw-link: #9cd2fa;
+  --shadow-claw-link-hover: #cde9fe;
+  --shadow-claw-success-color: #77c993;
+  --shadow-claw-warning-color: #e8c67a;
+  --shadow-claw-warning: #e8c67a;
+  --shadow-claw-error-color: #f29b96;
+  --shadow-claw-important-color: #f29b96;
+  --shadow-claw-on-error: #24120f;
+  --shadow-claw-hljs-background-color: #0f1722;
+  --shadow-claw-shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
+  --shadow-claw-shadow-md: 0 4px 12px rgba(0, 0, 0, 0.45);
+  --shadow-claw-shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.55);
+}
+
+html,
+body {
+  background-color: #0f1722;
+  color: #f1f6fb;
+}
+
+shadow-claw:not(:defined) {
+  background: #0f1722 !important;
+}
+
+shadow-claw,
+shadow-claw.light-mode,
+shadow-claw.dark-mode {
+  --shadow-claw-shadow-lg: none;
+}
