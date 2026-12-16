@@ -100,7 +100,7 @@
       },
       "readyWhen": "x11-window",
       "loadingTitle": "Starting Scribus",
-      "loadingSubtitle": "Preparing Scribus in your browser. The first start may take several minutes.",
+      "loadingSubtitle": "Preparing Scribus. The first start may take several minutes.",
       "allowExit": true,
       "exposeWebMcp": true
     },
