@@ -94,7 +94,7 @@
       "titlebar": {
         "mode": "hidden",
         "handle": "notch",
-        "handleEdge": "top",
+        "handleEdge": "left",
         "autoHide": false,
         "buttons": ["keyboard", "fullscreen", "exit"]
       },
