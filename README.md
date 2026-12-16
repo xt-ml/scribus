@@ -12,7 +12,7 @@ Scribus runs as a native X11 application in an Alpine Linux virtual machine in t
 
 The first start downloads and installs Scribus and its dependencies; this can take several minutes. The starting screen reports provisioning progress and logs. After the recipe's health-check timeout, **Open ShadowClaw** is available while startup continues.
 
-The kiosk has a frameless X11 canvas. Click the upper-right reveal area for audio, maximize, fullscreen, and **Open ShadowClaw** controls. From the fallback page, select **Launch Scribus** to return to the starting screen or the running window. `?kiosk=0` also opens ShadowClaw.
+The kiosk has a frameless X11 canvas. Tap or pull down the top-center handle (or drag it to any screen edge) for keyboard, full screen, and **Open ShadowClaw** controls. From the fallback page, select **Launch Scribus** to return to the starting screen or the running window. `?kiosk=0` also opens ShadowClaw.
 
 The VM disk is persistent browser storage under the `scribus` namespace, so later starts normally reuse the installed packages. Clearing browser data or resetting the disk removes that storage. Package networking is enabled during provisioning and disabled for guest runtime.
 
