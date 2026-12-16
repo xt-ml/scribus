@@ -47,6 +47,9 @@
     "sortOrder": "asc",
     "defaultPinnedPage": "/pages/main/index.html"
   },
+  "security": {
+    "workerScriptSrc": ["'wasm-unsafe-eval'", "blob:"]
+  },
   "webvm": {
     "enabled": true,
     "mode": "kiosk",
