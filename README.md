@@ -1,4 +1,4 @@
-# Scribus WebVM kiosk
+# [Scribus WebVM kiosk](https://xt-ml.github.io/scribus/)
 
 [![ShadowClaw](https://img.shields.io/badge/Github-xt--ml%2Fshadow--claw-red.svg)](https://github.com/xt-ml/shadow-claw)
 [![scribus](https://img.shields.io/badge/Github-xt--ml%2Fscribus-blue.svg)](https://github.com/xt-ml/scribus)
