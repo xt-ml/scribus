@@ -70,7 +70,8 @@
     "network": {
       "provision": {
         "internetAccess": true,
-        "netMode": "packages"
+        "netMode": "packages",
+        "alpineCacheMirror": "https://xt-ml.github.io/scribus-assets"
       },
       "runtime": {
         "internetAccess": false,
